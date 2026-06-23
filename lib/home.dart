@@ -4,9 +4,6 @@ class Home extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    TextEditingController phoneEditingController = TextEditingController();
-    TextEditingController passwordEditingController = TextEditingController();
-    final _formKey = GlobalKey<FormState>();
     return Scaffold(
       appBar: AppBar(
         title: Text('Contact List', style: TextStyle(
@@ -24,7 +21,6 @@ class Home extends StatelessWidget {
             children: [
               SizedBox(height: 20,),
               TextFormField(
-                controller: phoneEditingController,
                 decoration: InputDecoration(
                     hintText: 'Enter Name',
                     border: OutlineInputBorder(),
@@ -49,7 +45,7 @@ class Home extends StatelessWidget {
               ),
               SizedBox(height: 20,),
               TextFormField(
-                controller: passwordEditingController,
+                
                 decoration: InputDecoration(
                     hintText: 'Phone Number',
                     border: OutlineInputBorder(),
